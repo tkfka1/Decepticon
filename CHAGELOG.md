@@ -17,6 +17,7 @@ dated version section and add a comparison link.
 
 ## [Unreleased]
 
+- Proposed explicit authentication priority now refuses silent fallback to separately configured local providers, and Vertex service-account paths are no longer subject to API-key length validation ([PR #2196](https://github.com/BitterSecurity/Decepticon/pull/2196)).
 - Changelog sync review for the merged release image listing correction ([PR #2195](https://github.com/BitterSecurity/Decepticon/pull/2195)).
 - Merged correction of the release workflow image list to name Quantum Agent instead of LangGraph ([PR #2194](https://github.com/BitterSecurity/Decepticon/pull/2194)).
 - Changelog sync review for the merged v2 journal key precheck ([PR #2192](https://github.com/BitterSecurity/Decepticon/pull/2192)).
